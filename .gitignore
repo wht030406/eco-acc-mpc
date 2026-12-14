@@ -1,0 +1,10 @@
+slprj/
+*.slxc
+*.slx.autosave
+*.asv
+*.m~
+*.mex*
+~$*
+*.zip
+*.docx
+report/
